@@ -1,8 +1,10 @@
-import React from "react";
 import "./Header.css";
 
-function Header() {
-  return <></>;
+export default function Header({ totalXp }) {
+  return (
+    <header className="header">
+      <h1>Quest Board</h1>
+      <div className="xp-counter">{totalXp} XP earned</div>
+    </header>
+  );
 }
-
-export default Header;

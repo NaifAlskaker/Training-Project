@@ -1,0 +1,213 @@
+.quest-card {
+  background: #d9f1f3;
+  border-radius: 14px;
+  padding: 24px 22px;
+  min-height: 110px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.quest-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(86, 174, 187, 0.35);
+}
+
+.quest-card h3 {
+  margin: 0 0 16px;
+  color: #3f676d;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.completed-title {
+  color: #1f3f45 !important;
+}
+
+.quest-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.type-badge {
+  padding: 5px 12px;
+  border-radius: 14px;
+  font-size: 14px;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.type-badge.daily {
+  background: #b5fad9;
+  color: #3bb000;
+}
+
+.type-badge.side-quest {
+  background: #a2f1f4;
+  color: #014d6d;
+}
+
+.type-badge.epic {
+  background: #f8dfb4;
+  color: #f80000;
+}
+
+.xp-badge {
+  background: #8fc8cf;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+
+.quest-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.quest-actions button {
+  background: white;
+  padding: 8px 14px;
+  border-radius: 16px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.quest-actions button:hover {
+  transform: scale(1.08);
+}
+
+.done-button {
+  color: #3c7d5c;
+  border: 1px solid #8fc8a9;
+}
+
+.done-button:hover {
+  background: #dff8e8;
+  box-shadow: 0 0 14px rgba(90, 185, 120, 0.45);
+}
+
+.delete-button {
+  color: #b64f4f;
+  border: 1px solid #e6a1a1;
+}
+
+.delete-button:hover {
+  background: #ffe8e8;
+  box-shadow: 0 0 14px rgba(228, 104, 104, 0.45);
+}
+
+.quest-card {
+  position: relative;
+  overflow: visible;
+}
+
+.celebration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.confetti {
+  position: absolute;
+  font-size: 24px;
+  animation: popConfetti 1s ease forwards;
+}
+
+.c1 { top: 40%; left: 55%; }
+.c2 { top: 35%; left: 62%; }
+.c3 { top: 55%; left: 58%; }
+.c4 { top: 48%; left: 68%; }
+
+.thumbs {
+  position: absolute;
+  top: 38%;
+  left: 60%;
+  font-size: 42px;
+  animation: thumbsPop 1.1s ease forwards;
+}
+
+@keyframes popConfetti {
+  0% {
+    transform: scale(0) translateY(0);
+    opacity: 0;
+  }
+
+  40% {
+    transform: scale(1.4) translateY(-25px);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(0.8) translateY(-70px);
+    opacity: 0;
+  }
+}
+
+@keyframes thumbsPop {
+  0% {
+    transform: scale(0) rotate(-20deg);
+    opacity: 0;
+  }
+
+  40% {
+    transform: scale(1.3) rotate(8deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1) rotate(0);
+    opacity: 0;
+  }
+}
+
+.xp-fly{
+    position:absolute;
+
+    left:180px;
+    bottom:28px;
+
+    background:#69b8c8;
+    color:white;
+
+    padding:6px 14px;
+    border-radius:20px;
+
+    animation:flyXP 2s forwards;
+
+    pointer-events:none;
+}
+
+@keyframes flyXP{
+
+0%{
+transform:translate(0,0) scale(1);
+opacity:1;
+}
+
+100%{
+transform:translate(450px,-350px) scale(.4);
+opacity:0;
+}
+
+}
+.monster {
+  position: absolute;
+
+  top: -28px;
+  left: 0;
+
+  font-size: 34px;
+
+  transition: 0.3s ease;
+}

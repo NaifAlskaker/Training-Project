@@ -1,0 +1,36 @@
+.quest-form {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  display: flex;
+  gap: 14px;
+  margin: 28px 0;
+}
+
+.quest-form input {
+  flex: 1;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+.quest-form select {
+  width: 150px;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 18px;
+  background: white;
+}
+
+.quest-form button {
+  background: #40348f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0 24px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}

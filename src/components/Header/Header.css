@@ -1,20 +1,21 @@
-.app-header {
-    background-color: #f0f0f0;
-    padding: 1rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.header {
+  background: #f6f6f6;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.app-title {
-    font-size: 2rem;
-    font-weight: bold;
-    color: green;
+.header h1 {
+  color: green;
+  font-size: 30px;
+  margin: 0;
 }
 
-.xp-tag {
-    background-color: #e0e0e0;
-    padding: 0.5rem 1rem;
-    border-radius: 20px;
-    font-size: 0.9rem;
+.xp-counter {
+  background: #e5e5e5;
+  color: #777;
+  padding: 14px 24px;
+  border-radius: 25px;
+  font-size: 16px;
 }
