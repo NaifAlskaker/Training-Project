@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+
+.quest-board {
+  margin-top: 40px;
+  background: #6b4423;
+  border: 6px solid #ffb400;
+  border-radius: 10px;
+  box-shadow: 6px 6px 0 #3b2415;
+  overflow: hidden;
+}
+
+.board-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #7a5230;
+  border-bottom: 6px solid #ffb400;
+  font-family: "Press Start 2P", monospace;
+}
+
+.board-header h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #ffd54a;
+  text-shadow: 2px 2px #000;
+}
+
+.board-icon {
+  font-size: 22px;
+}
+
+.quest-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  background: #5b3b1d;
+  flex-wrap: wrap;
+}
+
+.search-input,
+.filter-select {
+  width: 240px;
+  padding: 12px 14px;
+  border: 3px solid #ffb400;
+  border-radius: 8px;
+  background: #2d1f14;
+  color: #fff7d6;
+  font-family: "Press Start 2P", monospace;
+  font-size: 8px;
+  outline: none;
+  box-shadow: 3px 3px 0 #3b2415;
+}
+
+.filter-select {
+  width: 170px;
+  cursor: pointer;
+}
+
+.search-input::placeholder {
+  color: #f6d98a;
+}
+
+.search-input:focus,
+.filter-select:focus {
+  border-color: #ffd54a;
+  box-shadow: 0 0 10px rgba(255, 213, 74, 0.5);
+}
+
+.quest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: 28px;
+  background: #5b3b1d;
+}
+
+.empty-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: "Press Start 2P", monospace;
+}
+
+.empty-icon {
+  font-size: 56px;
+  animation: floatIcon 2s ease-in-out infinite;
+}
+
+.empty-message h3 {
+  margin: 0;
+  color: #ffd54a;
+  font-size: 13px;
+  text-shadow: 2px 2px #000;
+}
+
+.empty-message p {
+  margin: 0;
+  color: #fff7d6;
+  font-size: 9px;
+  line-height: 2;
+}
+
+@keyframes floatIcon {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}

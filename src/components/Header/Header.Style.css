@@ -1,0 +1,53 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.pixel-header {
+  font-family: 'Press Start 2P', monospace;
+  background-color: transparent;
+  height: 290px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center; 
+  gap: 12px;
+  padding: 20px;
+  margin-bottom: 35px;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* خط الأرضية الثابت */
+
+
+
+/* باقي التنسيقات الفنية للوحة والبار */
+.game-title {
+  font-size: 34px; color: #ffd54a;
+text-shadow:4px 4px black;
+  margin: 10px 0 0px 0; letter-spacing: 3px; z-index: 10; position: relative;
+}
+
+.player-stats-box {
+  background: #7a5230 !important; padding: 10px 20px; border: 4px solid #f1b24a;
+  box-shadow: 4px 4px 0px #3b2415;
+   z-index: 10; 
+   position: relative;
+    width: 90%;
+     max-width: 490px; 
+}
+.stats-bars { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.stat-row { display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 15px; font-size: 11px; text-shadow: 2px 2px 0px #000000; color: #ffffff; width: 100%; }
+.pixel-bar-wrapper { position: relative; width: 290px; height: 44px; display: flex; align-items: flex-end; }
+.moving-avatar { position: absolute; bottom: 18px; font-size: 28px; transition: left 0.4s cubic-bezier(0.25, 0.8, 0.25, 1); cursor: pointer; z-index: 15; }
+.moving-avatar:hover { animation: pixelJump 0.3s infinite alternate ease-in-out; }
+@keyframes pixelJump { 0% { transform: translateY(0); } 100% { transform: translateY(-8px); } }
+.pixel-bar-container { width: 100%; height: 18px; background-color: #111111; border: 3px solid #ffffff; padding: 1px; box-sizing: border-box; }
+.pixel-bar { height: 100%; background-color: #00d2d3; transition: width 0.4s ease-in-out; }
+.xp-text { font-size: 9px; color: #bbf0ff; }
+.economy-row { display: flex; justify-content: space-around; align-items: center; border-top: 2px dashed #543921; padding-top: 8px; width: 100%; }
+.coins-box { color: #ffd700; font-size: 11px; display: flex; align-items: center; gap: 5px; text-shadow: 2px 2px 0px #000000; }
+.shop-btn { font-family: 'Press Start 2P', monospace; font-size: 8px; background-color: #d36e19; color: white; border: 2px solid #000000; padding: 6px 12px; cursor: pointer; box-shadow: 2px 2px 0px #000000; }
+.shop-btn:hover { background-color: #b05910; }
+.level-badge-container { display: flex; align-items: center; justify-content: center; gap: 6px; background-color: #4a3319; padding: 4px 10px; border: 2px solid #ffd700; border-radius: 4px; box-shadow: 2px 2px 0px #000000; }
+.badge-name { font-size: 8px; color: #ffd700; letter-spacing: 1px; }
